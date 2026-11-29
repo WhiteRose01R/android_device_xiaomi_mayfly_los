@@ -6,5 +6,4 @@ persist.vendor.sys.fp.fod.location.X_Y=433,2056
 persist.vendor.sys.fp.fod.size.width_height=214,214
 
 # Sensors
-ro.vendor.sensors.notifier.raw_light.enable=true
 ro.vendor.sensors.notifier.raw_light.unknown1=1
